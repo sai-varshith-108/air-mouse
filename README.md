@@ -1,4 +1,4 @@
-# Air Mouse 🖐️🖱️
+# Air Mouse 🖱️
 
 ### Control your computer using hand gestures.
 
@@ -31,7 +31,7 @@ The project explores the practical application of computer vision, hand landmark
 | Middle finger + thumb pinch | Right Click |
 | Thumb + little finger raised | Scroll Up |
 | Thumb only | Scroll Down |
-| Open palm / relaxed hand | Idle |
+| Open palm / relaxed hand | Rest Mode |
 
 Cursor movement is controlled through hand positioning within the tracking area.
 
